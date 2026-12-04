@@ -9,4 +9,7 @@ spec:
   selector:
     app.kubernetes.io/name: pipecd-filestore
   ports:
+  - name: s3
+    port: 8333
+    targetPort: s3
 
